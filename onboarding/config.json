@@ -1,0 +1,23 @@
+{
+  "clientName": "Markhor Patches",
+  "funnelUrl": "https://quote.markhorpatches.com/",
+  "funnelHost": "quote.markhorpatches.com",
+  "crmUrl": "https://crm.madvertlabs.com/patches",
+  "crmHost": "crm.madvertlabs.com",
+  "clientEmail": "info@markhorpatches.com",
+  "whatsapp": "+1 860 835 1486",
+  "sample": {
+    "patchType": "Embroidered",
+    "quantity": "100 to 249",
+    "width": "3.5",
+    "height": "3.5",
+    "backing": "Iron on",
+    "deadline": "Within 1 month",
+    "notes": "SAMPLE LEAD for your onboarding guide. Navy and gold please.",
+    "firstName": "Sample",
+    "lastName": "Customer",
+    "business": "Summit Outdoor Co (sample)",
+    "email": "faseeh198@gmail.com",
+    "phone": "8608351486"
+  }
+}
